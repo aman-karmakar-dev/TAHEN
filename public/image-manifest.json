@@ -1,0 +1,283 @@
+{
+  "generated": "2026-11-23T16:41:51.223Z",
+  "destinations": {
+    "10000000-0000-4000-8000-000000000002": {
+      "filePath": "C:\\aman.wedev\\TAHEN\\public\\images\\destinations\\amalfi-coast-italy.webp",
+      "fileUrl": "/images/destinations/amalfi-coast-italy.webp",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Atrani_%28Costiera_Amalfitana%2C_23-8-2011%29.jpg/3840px-Atrani_%28Costiera_Amalfitana%2C_23-8-2011%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "creator": "Paolo Costa Baldi",
+      "license": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "attribution": "Paolo Costa Baldi Own work (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Atrani_(Costiera_Amalfitana,_23-8-2011).jpg",
+      "width": 3840,
+      "height": 2551,
+      "metadata": {
+        "width": 3840,
+        "height": 2551,
+        "contentType": "image/jpeg",
+        "sha256": "9a9f32c7ee558ff24ad1c391af1f4218ac5e272cbd984f193ebb44688c876367"
+      }
+    },
+    "10000000-0000-4000-8000-000000000003": {
+      "filePath": "C:\\aman.wedev\\TAHEN\\public\\images\\destinations\\bali-indonesia.webp",
+      "fileUrl": "/images/destinations/bali-indonesia.webp",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/Bali%2C_Extinct_caldera_slopes%2C_Forest%2C_East_Bali%2C_Indonesia.jpg/3840px-Bali%2C_Extinct_caldera_slopes%2C_Forest%2C_East_Bali%2C_Indonesia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "creator": "Vyacheslav Argenberg",
+      "license": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "attribution": "Vyacheslav Argenberg Own work (https://creativecommons.org/licenses/by/4.0) — https://commons.wikimedia.org/wiki/File:Bali,_Extinct_caldera_slopes,_Forest,_East_Bali,_Indonesia.jpg",
+      "width": 3840,
+      "height": 2560,
+      "metadata": {
+        "width": 3840,
+        "height": 2560,
+        "contentType": "image/jpeg",
+        "sha256": "12d7b83614de17f6823b35083d04383d9fd8d1c4554acbfd17c10aa87be9f000"
+      }
+    },
+    "10000000-0000-4000-8000-000000000006": {
+      "filePath": "C:\\aman.wedev\\TAHEN\\public\\images\\destinations\\iceland.webp",
+      "fileUrl": "/images/destinations/iceland.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Iceland_satellite.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Jeff Schmaltz",
+      "license": "pd",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Iceland_satellite.jpg",
+      "attribution": "Jeff Schmaltz — https://commons.wikimedia.org/wiki/File:Iceland_satellite.jpg",
+      "width": 2600,
+      "height": 2000,
+      "metadata": {
+        "width": 2600,
+        "height": 2000,
+        "contentType": "image/jpeg",
+        "sha256": "99e7a1ba4f37971381dcda1746229dfe20a6b14f1b4d208e48a6163fc6b0777f"
+      }
+    },
+    "10000000-0000-4000-8000-000000000001": {
+      "filePath": null,
+      "fileUrl": null,
+      "sourceUrl": null,
+      "creator": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": "No free-license image found for Kyoto, Japan.",
+      "width": 1200,
+      "height": 800
+    },
+    "10000000-0000-4000-8000-000000000005": {
+      "filePath": null,
+      "fileUrl": null,
+      "sourceUrl": null,
+      "creator": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": "No free-license image found for Marrakech, Morocco.",
+      "width": 1200,
+      "height": 800
+    },
+    "10000000-0000-4000-8000-000000000004": {
+      "filePath": null,
+      "fileUrl": null,
+      "sourceUrl": null,
+      "creator": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": "No free-license image found for Swiss Alps, Switzerland.",
+      "width": 1200,
+      "height": 800
+    }
+  },
+  "stays": {
+    "20000000-0000-4000-8000-000000000007": {
+      "filePath": "C:\\aman.wedev\\TAHEN\\public\\images\\stays\\20000000-0000-4000-8000-000000000007.webp",
+      "fileUrl": "/images/stays/20000000-0000-4000-8000-000000000007.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Champ%C3%A9ry%2C_a_woman_of_Champ%C3%A9ry%2C_Valais%2C_Alps_of%2C_Switzerland-LCCN2001703289.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Photochrom Print Collection",
+      "license": "pd",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Champ%C3%A9ry,_a_woman_of_Champ%C3%A9ry,_Valais,_Alps_of,_Switzerland-LCCN2001703289.jpg",
+      "attribution": "Photochrom Print Collection — https://commons.wikimedia.org/wiki/File:Champ%C3%A9ry,_a_woman_of_Champ%C3%A9ry,_Valais,_Alps_of,_Switzerland-LCCN2001703289.jpg",
+      "width": 3715,
+      "height": 2807,
+      "metadata": {
+        "width": 3715,
+        "height": 2807,
+        "contentType": "image/jpeg",
+        "sha256": "f2a83cdf1378bfda4862311f24a8a9d535dca0774a3e0f08c0b580b1f275c713"
+      }
+    },
+    "20000000-0000-4000-8000-000000000003": {
+      "filePath": null,
+      "fileUrl": null,
+      "sourceUrl": null,
+      "creator": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": "No free-license image found for Casa sul Mare.",
+      "width": 800,
+      "height": 600
+    },
+    "20000000-0000-4000-8000-000000000010": {
+      "filePath": "C:\\aman.wedev\\TAHEN\\public\\images\\stays\\20000000-0000-4000-8000-000000000010.webp",
+      "fileUrl": "/images/stays/20000000-0000-4000-8000-000000000010.webp",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Morocco_Maroc_-_Marrakech_-_Riad_Houdou_-_Photo_Image_Photography_%289127830044%29.jpg/3840px-Morocco_Maroc_-_Marrakech_-_Riad_Houdou_-_Photo_Image_Photography_%289127830044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "creator": "Grand Parc - Bordeaux, France from France",
+      "license": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "Grand Parc - Bordeaux, France from France Morocco Maroc - Marrakech - Riad Houdou - Photo Image Photography (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:Morocco_Maroc_-_Marrakech_-_Riad_Houdou_-_Photo_Image_Photography_(9127830044).jpg",
+      "width": 3840,
+      "height": 2560,
+      "metadata": {
+        "width": 3840,
+        "height": 2560,
+        "contentType": "image/jpeg",
+        "sha256": "ac7a215e69f4961a814fbe1c9e34cb10f179abd4fd73863e2afc3bf2737640db"
+      }
+    },
+    "20000000-0000-4000-8000-000000000012": {
+      "filePath": "C:\\aman.wedev\\TAHEN\\public\\images\\stays\\20000000-0000-4000-8000-000000000012.webp",
+      "fileUrl": "/images/stays/20000000-0000-4000-8000-000000000012.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Old-House_-_Flickr_-_lydurs.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Lydur Skulason from Iceland",
+      "license": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "Lydur Skulason from Iceland Old-House (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:Old-House_-_Flickr_-_lydurs.jpg",
+      "width": 963,
+      "height": 550,
+      "metadata": {
+        "width": 963,
+        "height": 550,
+        "contentType": "image/jpeg",
+        "sha256": "02f7caa3f8beb4404b1bd6d191d6a39ec6a6a4f5205c47e202c0a06e614262e9"
+      }
+    },
+    "20000000-0000-4000-8000-000000000002": {
+      "filePath": "C:\\aman.wedev\\TAHEN\\public\\images\\stays\\20000000-0000-4000-8000-000000000002.webp",
+      "fileUrl": "/images/stays/20000000-0000-4000-8000-000000000002.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Machiya_of_Kyoto_and_Osaka.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "喜多川守貞",
+      "license": "pd",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Machiya_of_Kyoto_and_Osaka.jpeg",
+      "attribution": "喜多川守貞 — https://commons.wikimedia.org/wiki/File:Machiya_of_Kyoto_and_Osaka.jpeg",
+      "width": 2068,
+      "height": 1599,
+      "metadata": {
+        "width": 2068,
+        "height": 1599,
+        "contentType": "image/jpeg",
+        "sha256": "ac3688d0b71704886d2d94c795a5389d74814e63c55bb413fde76a2a4ed1df56"
+      }
+    },
+    "20000000-0000-4000-8000-000000000009": {
+      "filePath": "C:\\aman.wedev\\TAHEN\\public\\images\\stays\\20000000-0000-4000-8000-000000000010.webp",
+      "fileUrl": "/images/stays/20000000-0000-4000-8000-000000000010.webp",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Morocco_Maroc_-_Marrakech_-_Riad_Houdou_-_Photo_Image_Photography_%289127830044%29.jpg/3840px-Morocco_Maroc_-_Marrakech_-_Riad_Houdou_-_Photo_Image_Photography_%289127830044%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "creator": "Grand Parc - Bordeaux, France from France",
+      "license": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "attribution": "Grand Parc - Bordeaux, France from France Morocco Maroc - Marrakech - Riad Houdou - Photo Image Photography (https://creativecommons.org/licenses/by/2.0) — https://commons.wikimedia.org/wiki/File:Morocco_Maroc_-_Marrakech_-_Riad_Houdou_-_Photo_Image_Photography_(9127830044).jpg",
+      "width": 3840,
+      "height": 2560,
+      "metadata": {
+        "width": 3840,
+        "height": 2560,
+        "contentType": "image/jpeg",
+        "sha256": "ac7a215e69f4961a814fbe1c9e34cb10f179abd4fd73863e2afc3bf2737640db"
+      }
+    },
+    "20000000-0000-4000-8000-000000000006": {
+      "filePath": "C:\\aman.wedev\\TAHEN\\public\\images\\stays\\20000000-0000-4000-8000-000000000006.webp",
+      "fileUrl": "/images/stays/20000000-0000-4000-8000-000000000006.webp",
+      "sourceUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Downtown_Ubud_Bali_Indonesia_-_panoramio_%2826%29.jpg/3840px-Downtown_Ubud_Bali_Indonesia_-_panoramio_%2826%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "creator": "Michelle Maria",
+      "license": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "attribution": "Michelle Maria https://web.archive.org/web/20161025170808/http://www.panoramio.com/photo/87251874 (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Downtown_Ubud_Bali_Indonesia_-_panoramio_(26).jpg",
+      "width": 3840,
+      "height": 2493,
+      "metadata": {
+        "width": 3840,
+        "height": 2493,
+        "contentType": "image/jpeg",
+        "sha256": "3f38636e582a920e2d306f78d20202785907e938301c2e885a985f49981c8747"
+      }
+    },
+    "20000000-0000-4000-8000-000000000001": {
+      "filePath": "C:\\aman.wedev\\TAHEN\\public\\images\\stays\\20000000-0000-4000-8000-000000000002.webp",
+      "fileUrl": "/images/stays/20000000-0000-4000-8000-000000000002.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Machiya_of_Kyoto_and_Osaka.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "喜多川守貞",
+      "license": "pd",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Machiya_of_Kyoto_and_Osaka.jpeg",
+      "attribution": "喜多川守貞 — https://commons.wikimedia.org/wiki/File:Machiya_of_Kyoto_and_Osaka.jpeg",
+      "width": 2068,
+      "height": 1599,
+      "metadata": {
+        "width": 2068,
+        "height": 1599,
+        "contentType": "image/jpeg",
+        "sha256": "ac3688d0b71704886d2d94c795a5389d74814e63c55bb413fde76a2a4ed1df56"
+      }
+    },
+    "20000000-0000-4000-8000-000000000011": {
+      "filePath": "C:\\aman.wedev\\TAHEN\\public\\images\\stays\\20000000-0000-4000-8000-000000000011.webp",
+      "fileUrl": "/images/stays/20000000-0000-4000-8000-000000000011.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Hekla_Aurora_cabin_757.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "File:Hekla Aurora cabin.jpg: Icelandair\nderivative work: Altair78",
+      "license": "by",
+      "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+      "attribution": "File:Hekla Aurora cabin.jpg: Icelandair\nderivative work: Altair78 This file was derived from:  Hekla Aurora cabin.jpg: (https://creativecommons.org/licenses/by/3.0) — https://commons.wikimedia.org/wiki/File:Hekla_Aurora_cabin_757.jpg",
+      "width": 2427,
+      "height": 1618,
+      "metadata": {
+        "width": 2427,
+        "height": 1618,
+        "contentType": "image/jpeg",
+        "sha256": "68b8884f4461dbc603065f814efd15cbf3ec94035d65b396990907b75e68c5d7"
+      }
+    },
+    "20000000-0000-4000-8000-000000000008": {
+      "filePath": "C:\\aman.wedev\\TAHEN\\public\\images\\stays\\20000000-0000-4000-8000-000000000007.webp",
+      "fileUrl": "/images/stays/20000000-0000-4000-8000-000000000007.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/Champ%C3%A9ry%2C_a_woman_of_Champ%C3%A9ry%2C_Valais%2C_Alps_of%2C_Switzerland-LCCN2001703289.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Photochrom Print Collection",
+      "license": "pd",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Champ%C3%A9ry,_a_woman_of_Champ%C3%A9ry,_Valais,_Alps_of,_Switzerland-LCCN2001703289.jpg",
+      "attribution": "Photochrom Print Collection — https://commons.wikimedia.org/wiki/File:Champ%C3%A9ry,_a_woman_of_Champ%C3%A9ry,_Valais,_Alps_of,_Switzerland-LCCN2001703289.jpg",
+      "width": 3715,
+      "height": 2807,
+      "metadata": {
+        "width": 3715,
+        "height": 2807,
+        "contentType": "image/jpeg",
+        "sha256": "f2a83cdf1378bfda4862311f24a8a9d535dca0774a3e0f08c0b580b1f275c713"
+      }
+    },
+    "20000000-0000-4000-8000-000000000005": {
+      "filePath": null,
+      "fileUrl": null,
+      "sourceUrl": null,
+      "creator": null,
+      "license": null,
+      "licenseUrl": null,
+      "attribution": "No free-license image found for Ubud Jungle House.",
+      "width": 800,
+      "height": 600
+    },
+    "20000000-0000-4000-8000-000000000004": {
+      "filePath": "C:\\aman.wedev\\TAHEN\\public\\images\\stays\\20000000-0000-4000-8000-000000000004.webp",
+      "fileUrl": "/images/stays/20000000-0000-4000-8000-000000000004.webp",
+      "sourceUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Villa_Cimbrone_Ravello_II.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+      "creator": "Jensens",
+      "license": "pd",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Villa_Cimbrone_Ravello_II.jpg",
+      "attribution": "Jensens — https://commons.wikimedia.org/wiki/File:Villa_Cimbrone_Ravello_II.jpg",
+      "width": 2850,
+      "height": 1698,
+      "metadata": {
+        "width": 2850,
+        "height": 1698,
+        "contentType": "image/jpeg",
+        "sha256": "cb102bc6a790945d330466d8581ead44388584322257b402d9ae318af1b32bc3"
+      }
+    }
+  }
+}

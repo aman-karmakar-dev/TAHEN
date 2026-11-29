@@ -1,0 +1,20 @@
+import { useEffect, useState } from 'react'
+
+export function usePrefersReducedMotion() {
+  const [prefersReducedMotion, setPrefersReducedMotion] = useState(
+    () =>
+      typeof window !== 'undefined' &&
+      window.matchMedia('(prefers-reduced-motion: reduce)').matches
+  )
+
+  useEffect(() => {
+    const query = window.matchMedia('(prefers-reduced-motion: reduce)')
+
+    const handleChange = (event) => setPrefersReducedMotion(event.matches)
+    query.addEventListener('change', handleChange)
+
+    return () => query.removeEventListener('change', handleChange)
+  }, [])
+
+  return prefersReducedMotion
+}

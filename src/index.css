@@ -1,16 +1,274 @@
 @import "tailwindcss";
 
-:root {
-  font-family: Inter, sans-serif;
-  background: #0b1114;
-  color: #f2f0e9;
+@theme {
+  /* TAHEN palette */
+  --color-moss: #20251f;
+  --color-chalk: #eae8e0;
+  --color-stone: #c9c8bb;
+  --color-lichen: #777f6c;
+  --color-clay: #a17c62;
+  --color-porcelain: #f5f3ed;
+
+  /* Accessible derivatives for small text and hover states */
+  --color-lichen-deep: #4a5144;
+  --color-clay-deep: #7a4a32;
+  /* Accessible clay for text on moss (4.14:1 was below AA); 6.14:1 here. */
+  --color-clay-on-dark: #c49a7d;
+
+  /* Semantic roles */
+  --color-text: var(--color-moss);
+  --color-text-muted: var(--color-lichen-deep);
+  --color-surface: var(--color-porcelain);
+  --color-surface-alt: var(--color-chalk);
+  --color-border: var(--color-stone);
+
+  /* Legacy utility aliases – keep existing components working unchanged */
+  --color-ink: var(--color-moss);
+  --color-ink-soft: var(--color-lichen-deep);
+  --color-ivory: var(--color-porcelain);
+  --color-ivory-deep: var(--color-chalk);
+  --color-sand: var(--color-stone);
+  --color-ocean: var(--color-moss);
+  --color-ocean-deep: var(--color-clay-deep);
+  --color-terracotta: var(--color-clay);
+  --color-terracotta-deep: var(--color-clay-deep);
+
+  /* Typography */
+  --font-display: "Newsreader Variable", "Iowan Old Style", Georgia, "Times New Roman", serif;
+  --font-sans: "Inter Variable", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  --text-xs: 0.75rem;
+  --text-sm: 0.875rem;
+  --text-base: 1rem;
+  --text-lg: 1.125rem;
+  --text-xl: 1.25rem;
+  --text-2xl: 1.5rem;
+  --text-3xl: 2rem;
+  --text-4xl: 2.75rem;
+  --text-5xl: 3.75rem;
+  --text-6xl: 4.75rem;
+
+  --leading-tight: 1.1;
+  --leading-snug: 1.3;
+  --leading-normal: 1.5;
+  --leading-relaxed: 1.7;
+
+  --tracking-display: -0.025em;
+  --tracking-label: 0.2em;
+  --tracking-wordmark: 0.32em;
+
+  /* Spacing */
+  --space-1: 0.25rem;
+  --space-2: 0.5rem;
+  --space-3: 0.75rem;
+  --space-4: 1rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --space-24: 6rem;
+
+  /* Borders and radii */
+  --border-hairline: 1px;
+  --radius-sm: 0.375rem;
+  --radius-md: 0.5rem;
+  --radius-lg: 0.75rem;
+  --radius-xl: 1rem;
+  --radius-2xl: 1.5rem;
+  --radius-full: 9999px;
 }
 
-* {
-  box-sizing: border-box;
+@layer base {
+  *,
+  *::before,
+  *::after {
+    box-sizing: border-box;
+    border-color: var(--color-border);
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    margin: 0;
+    min-width: 320px;
+    background-color: var(--color-surface);
+    color: var(--color-text);
+    font-family: var(--font-sans);
+    font-weight: var(--font-weight-regular);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--color-moss);
+    outline-offset: 2px;
+    box-shadow: 0 0 0 4px var(--color-porcelain);
+  }
 }
 
-body {
-  margin: 0;
-  min-width: 320px;
+@layer components {
+  .container-x {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+
+  @media (min-width: 1600px) {
+    .container-x {
+      max-width: 1360px;
+    }
+  }
+
+  @media (min-width: 2000px) {
+    .container-x {
+      max-width: 1600px;
+    }
+  }
+
+  .wordmark {
+    font-family: var(--font-display);
+    font-size: 1.375rem;
+    font-weight: var(--font-weight-medium);
+    line-height: 1;
+    letter-spacing: var(--tracking-wordmark);
+    padding-left: var(--tracking-wordmark);
+    text-transform: uppercase;
+    color: var(--color-text);
+  }
+
+  .wordmark-sm {
+    font-size: 1rem;
+  }
+
+  .eyebrow {
+    @apply text-xs font-semibold uppercase;
+    letter-spacing: var(--tracking-label);
+    color: var(--color-text);
+  }
+
+  .lede {
+    @apply mt-4 text-lg leading-relaxed;
+    color: var(--color-text-muted);
+  }
+
+  .section {
+    @apply py-16 sm:py-24;
+  }
+
+  .btn {
+    @apply inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold transition-colors;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center rounded-full px-6 py-3 text-sm font-semibold transition-colors;
+    background-color: var(--color-moss);
+    color: var(--color-porcelain);
+  }
+
+  .btn-primary:hover {
+    background-color: var(--color-clay-deep);
+  }
+
+  .btn-ghost {
+    @apply inline-flex items-center justify-center rounded-full border px-6 py-3 text-sm font-semibold transition-colors;
+    border-color: var(--color-stone);
+    color: var(--color-text);
+  }
+
+  .btn-ghost:hover {
+    border-color: var(--color-moss);
+  }
+
+  .skip-link {
+    @apply sr-only focus:not-sr-only focus:absolute focus:left-4 focus:top-4 focus:z-50 focus:rounded focus:px-4 focus:py-2 focus:shadow-lg;
+    background-color: var(--color-porcelain);
+    color: var(--color-text);
+  }
+
+  .reveal {
+    opacity: 0;
+    transform: translateY(14px);
+    transition:
+      opacity 0.5s ease,
+      transform 0.5s ease;
+  }
+
+  .reveal.is-visible {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* TAHEN calendar — fully restyled React Day Picker */
+.tahen-calendar {
+  width: 100%;
+  color: var(--color-moss);
+  font-family: var(--font-sans);
+}
+.tahen-cal-months { display: flex; flex-direction: column; gap: 2.5rem; }
+@media (min-width: 1280px) { .tahen-cal-months { flex-direction: row; } }
+.tahen-cal-month { width: 100%; min-width: 0; }
+.tahen-cal-caption {
+  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
+  border-bottom: 1px solid var(--color-stone); padding-bottom: 0.75rem;
+}
+.tahen-cal-caption-label { font-family: var(--font-display); font-size: 1.35rem; letter-spacing: -0.02em; }
+.tahen-cal-nav { display: flex; align-items: center; gap: 0.5rem; }
+.tahen-cal-nav-btn {
+  display: inline-flex; align-items: center; justify-content: center;
+  width: 2rem; height: 2rem; border: 1px solid var(--color-stone); color: var(--color-lichen-deep);
+  transition: border-color 0.2s, color 0.2s;
+}
+.tahen-cal-nav-btn:hover { border-color: var(--color-moss); color: var(--color-moss); }
+.tahen-cal-grid { width: 100%; border-collapse: collapse; }
+.tahen-cal-weekdays { display: grid; grid-template-columns: repeat(7, 1fr); }
+.tahen-cal-weekday {
+  padding: 0.9rem 0 0.6rem; text-align: center;
+  font-size: 0.55rem; font-weight: 600; letter-spacing: 0.15em; text-transform: uppercase; color: var(--color-lichen);
+}
+.tahen-cal-week { display: grid; grid-template-columns: repeat(7, 1fr); }
+.tahen-cal-day { display: flex; align-items: center; justify-content: center; }
+.tahen-cal-day-btn {
+  width: 2.5rem; height: 2.5rem; font-size: 0.8rem; font-variant-numeric: tabular-nums;
+  color: var(--color-moss); transition: background-color 0.15s, color 0.15s;
+}
+.tahen-cal-day-btn:hover { background: var(--color-chalk); }
+.tahen-cal-selected .tahen-cal-day-btn,
+.tahen-cal-selected.tahen-cal-range-middle .tahen-cal-day-btn {
+  background: var(--color-moss); color: var(--color-porcelain);
+}
+.tahen-cal-range-middle:not(.tahen-cal-selected) .tahen-cal-day-btn { background: var(--color-chalk); }
+.tahen-cal-disabled .tahen-cal-day-btn { opacity: 0.25; }
+.tahen-cal-outside { visibility: hidden; }
+.tahen-cal-today:not(.tahen-cal-selected) .tahen-cal-day-btn { box-shadow: inset 0 0 0 1px var(--color-clay); }
+
+/* Radix dialog transitions */
+.dialog-overlay[data-state='open'] { animation: tahen-fade-in 0.2s ease-out; }
+.dialog-content[data-state='open'] { animation: tahen-rise-in 0.28s cubic-bezier(0.22, 1, 0.36, 1); }
+@keyframes tahen-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes tahen-rise-in { from { opacity: 0; transform: translate(-50%, -46%) translateY(14px); } to { opacity: 1; transform: translate(-50%, -50%) translateY(0); } }
+.sheet-content[data-state='open'] { animation: tahen-sheet-in 0.3s cubic-bezier(0.22, 1, 0.36, 1); }
+@keyframes tahen-sheet-in { from { transform: translateY(3%); opacity: 0.6; } to { transform: translateY(0); opacity: 1; } }
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .reveal {
+    opacity: 1;
+    transform: none;
+  }
 }
